@@ -1,8 +1,27 @@
 [
     {
         "caretX": 1,
+        "caretY": 201,
+        "filename": "E:/devc++/DEV/SeewoKiller/files.cpp",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 10160
+    },
+    {
+        "caretX": 37,
+        "caretY": 16,
+        "filename": "E:/devc++/DEV/SeewoKiller/main.cpp",
+        "focused": true,
+        "isOpen": true,
+        "left": 0,
+        "order": 0,
+        "top": 0
+    },
+    {
+        "caretX": 1,
         "caretY": 1,
-        "filename": "E:/devc++/DEV/SeewoKiller/game.h",
+        "filename": "E:/devc++/DEV/SeewoKiller/files.h",
         "focused": false,
         "isOpen": false,
         "left": 0,
@@ -10,8 +29,73 @@
     },
     {
         "caretX": 1,
-        "caretY": 1,
-        "filename": "E:/devc++/DEV/SeewoKiller/files.h",
+        "caretY": 16,
+        "filename": "E:/devc++/DEV/SeewoKiller/exeWatcher.h",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 0
+    },
+    {
+        "caretX": 29,
+        "caretY": 4,
+        "filename": "E:/devc++/DEV/SeewoKiller/.spl_WHSTU_Rainbow.cpp",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 0
+    },
+    {
+        "caretX": 1,
+        "caretY": 3,
+        "filename": "E:/devc++/DEV/SeewoKiller/CameraRec.h",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 0
+    },
+    {
+        "caretX": 30,
+        "caretY": 277,
+        "filename": "E:/devc++/DEV/SeewoKiller/exeWatcher.cpp",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 3300
+    },
+    {
+        "caretX": 20,
+        "caretY": 4,
+        "filename": "E:/devc++/DEV/SeewoKiller/web.h",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 0
+    },
+    {
+        "caretX": 1,
+        "caretY": 25,
+        "filename": "E:/devc++/DEV/SeewoKiller/RunAsTrIns.cpp",
+        "focused": false,
+        "isOpen": true,
+        "left": 0,
+        "order": 2,
+        "top": 396
+    },
+    {
+        "caretX": 82,
+        "caretY": 75,
+        "filename": "E:/devc++/DEV/SeewoKiller/main.h",
+        "focused": false,
+        "isOpen": true,
+        "left": 0,
+        "order": 1,
+        "top": 0
+    },
+    {
+        "caretX": 21,
+        "caretY": 5,
+        "filename": "E:/devc++/DEV/SeewoKiller/cmdCtrl.h",
         "focused": false,
         "isOpen": false,
         "left": 0,
@@ -28,96 +112,12 @@
     },
     {
         "caretX": 28,
-        "caretY": 3,
-        "filename": "E:/devc++/DEV/SeewoKiller/game.cpp",
-        "focused": false,
-        "isOpen": false,
-        "left": 0,
-        "top": 0
-    },
-    {
-        "caretX": 25,
-        "caretY": 931,
-        "filename": "E:/devc++/DEV/SeewoKiller/main.cpp",
-        "focused": true,
-        "isOpen": true,
-        "left": 0,
-        "order": 2,
-        "top": 36960
-    },
-    {
-        "caretX": 1,
-        "caretY": 201,
-        "filename": "E:/devc++/DEV/SeewoKiller/files.cpp",
-        "focused": false,
-        "isOpen": false,
-        "left": 0,
-        "top": 10160
-    },
-    {
-        "caretX": 1,
-        "caretY": 20,
-        "filename": "E:/devc++/DEV/SeewoKiller/SeewoKiller_private.h",
-        "focused": false,
-        "isOpen": false,
-        "left": 0,
-        "top": 0
-    },
-    {
-        "caretX": 30,
-        "caretY": 277,
-        "filename": "E:/devc++/DEV/SeewoKiller/exeWatcher.cpp",
-        "focused": false,
-        "isOpen": false,
-        "left": 0,
-        "top": 7400
-    },
-    {
-        "caretX": 29,
-        "caretY": 4,
-        "filename": "E:/devc++/DEV/SeewoKiller/.spl_WHSTU_Rainbow.cpp",
-        "focused": false,
-        "isOpen": false,
-        "left": 0,
-        "top": 0
-    },
-    {
-        "caretX": 21,
-        "caretY": 5,
-        "filename": "E:/devc++/DEV/SeewoKiller/cmdCtrl.h",
-        "focused": false,
-        "isOpen": false,
-        "left": 0,
-        "top": 0
-    },
-    {
-        "caretX": 110,
-        "caretY": 49,
-        "filename": "E:/devc++/DEV/SeewoKiller/main.h",
-        "focused": false,
-        "isOpen": true,
-        "left": 2201,
-        "order": 1,
-        "top": 1680
-    },
-    {
-        "caretX": 28,
         "caretY": 2,
         "filename": "E:/devc++/DEV/SeewoKiller/cmdCtrl.cpp",
         "focused": false,
         "isOpen": false,
         "left": 0,
         "top": 0
-    },
-    {
-        "caretX": 7,
-        "caretY": 24,
-        "filename": "E:/devc++/DEV/SeewoKiller/exeWatcher.h",
-        "focused": false,
-        "isOpen": true,
-        "left": 0,
-        "order": 0,
-        "top": 240
     },
     {
         "caretX": 24,
@@ -129,30 +129,49 @@
         "top": 240
     },
     {
-        "caretX": 1,
-        "caretY": 3,
-        "filename": "E:/devc++/DEV/SeewoKiller/CameraRec.h",
-        "focused": false,
-        "isOpen": false,
-        "left": 0,
-        "top": 0
-    },
-    {
-        "caretX": 20,
-        "caretY": 4,
-        "filename": "E:/devc++/DEV/SeewoKiller/web.h",
-        "focused": false,
-        "isOpen": false,
-        "left": 0,
-        "top": 0
-    },
-    {
         "caretX": 21,
         "caretY": 4,
         "filename": "E:/devc++/DEV/SeewoKiller/web.cpp",
         "focused": false,
         "isOpen": false,
         "left": 0,
+        "top": 0
+    },
+    {
+        "caretX": 28,
+        "caretY": 3,
+        "filename": "E:/devc++/DEV/SeewoKiller/game.cpp",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 0
+    },
+    {
+        "caretX": 1,
+        "caretY": 20,
+        "filename": "E:/devc++/DEV/SeewoKiller/SeewoKiller_private.h",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 0
+    },
+    {
+        "caretX": 1,
+        "caretY": 1,
+        "filename": "E:/devc++/DEV/SeewoKiller/game.h",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 0
+    },
+    {
+        "caretX": 12,
+        "caretY": 5,
+        "filename": "E:/devc++/DEV/SeewoKiller/RunAnTrIns.h",
+        "focused": false,
+        "isOpen": true,
+        "left": 0,
+        "order": 3,
         "top": 0
     }
 ]

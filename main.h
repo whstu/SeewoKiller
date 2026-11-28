@@ -72,7 +72,7 @@ inline struct Word {
 	std::vector<std::string> game = {"NULL", "返回", "数字炸弹", "五子棋", "飞机大战", "恶魔轮盘赌"};
 	std::vector<std::string> joke = {"NULL", "返回", "杀WPS+希沃白板+希沃视频展台", "提取U盘文件","RAM内存消耗器"};
 	std::vector<std::string> reg = {"NULL", "返回", "禁用任务栏菜单", "启用任务栏菜单", "禁用快捷键", "启用快捷键", "启用显示登录详细信息", "禁用显示登录详细信息", "登录时显示提示", "取消登录时显示提示"};
-	std::vector<std::string> dev = {"NULL", "返回", "释放进度条COM接口", "版本信息", "关闭开发者模式"};
+	std::vector<std::string> dev = {"NULL", "返回", "释放进度条COM接口","获取TrustedInstaller权限", "版本信息", "关闭开发者模式"};
 } word;
 
 inline struct DefaultWord {

@@ -106,6 +106,8 @@
 > 
 > 除 SeewoKiller_custom 外，计算π的功能需要另外下载，并手动存至安装目录下。
 > 要下载计算π的功能，请点击[**此处**](https://github.com/whstu/SeewoKiller/releases/tag/pai-1.0)
+> 
+> 近期有用户反映缺少运行时。我在[**此处**](https://whstu.lanzouq.com/ib73J4hmfv5a)放了运行时文件，密码1234，解压后放在软件安装目录即可。
 
 ## 获取帮助
 

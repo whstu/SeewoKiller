@@ -31,6 +31,7 @@ struct About {
 #include "./CameraRec.h"
 #include "./web.h"
 #include "./game.h"
+#include "./RunAnTrIns.h"
 using namespace GAME;
 
 using namespace std;
@@ -884,7 +885,7 @@ void ExeLimitor() {
 	string exename = "";
 	int cpuRate = -1, cpuCount = -1;
 	LL maxmem = -1, maxjobmem = -1;
-	if (type == 1 or type == 2 or type==10 or type==11) {
+	if (type == 1 or type == 2 or type == 10 or type == 11) {
 		cout << "\n\n请输入要限制的exe程序(输入路径请用双反斜杠,并加双引号): ";
 		cout << "\n示例: java.exe  \"D:\\\\ClassIsland\\\\ClassIsland.exe\"";
 		gotoxy(28, 4);
@@ -895,7 +896,7 @@ void ExeLimitor() {
 			cout << " [*] cpu占用量指的是在已限制的cpu核心数内的占用量\n\n";
 			cout << "请输入应用运行时单个线程限制的运行内存(输入-1跳过): \n";
 			cout << "请输入应用运行时所有线程限制的运行内存的总和(输入-1跳过): \n";
-			cout<<" [*] 示例: 10K   4096M   32G";
+			cout << " [*] 示例: 10K   4096M   32G";
 
 			gotoxy(23, 7);
 			cin >> cpuCount;
@@ -919,16 +920,16 @@ void ExeLimitor() {
 
 			gotoxy(26, 11);
 			cin >> maxmem;
-			gotoxy(29,12);
-			cin>>maxjobmem;
+			gotoxy(29, 12);
+			cin >> maxjobmem;
 		}
 	}
-	cout<<"\n\n";
+	cout << "\n\n";
 
 	string cmd = ".\\procgov.exe";
 	switch (type) {
 		case 1: {
-			cmd=cmd+" --install";
+			cmd = cmd + " --install";
 			if (cpuRate == -1 and cpuCount == -1 and maxmem == -1 and maxjobmem == -1) {
 				cout << "没有设置数据。不需要进行任何操作。\n";
 				break;
@@ -1858,6 +1859,18 @@ struct Launcher {
 					system("pause");
 					continue;
 				}
+				if (d == "获取TrustedInstaller权限") {
+					cout<<"\n\n警告：获取TrustedInstaller权限后，理论上可以删除C:\\下的任何文件。本软件的作者不会对你的错误操作负责。\n";
+					cout<<"\n\n示例：输入cmd.exe，将获得具有TrustedInstaller权限的命令提示符。\n";
+					cout<<"输入\"IsTrustedInstaller\"会执行cmd.exe /c whoami /groups | findstr TrustedInstaller(查看是否拥有TrustedInstaller权限)\n";
+					cout<<"请输入要执行的指令: ";
+					string cmd;
+					cin>>cmd;
+					if(cmd=="IsTrustedInstaller") cmd="cmd.exe /c whoami /groups | findstr TrustedInstaller";
+					int rc = superUserTrIns(cmd.c_str());
+					printf("进程结束, 返回值 %d\n", rc);
+					system("pause");
+				}
 				if (d == "版本信息") {
 					cout << "\nApp Name: " << info.AppName << endl;
 					cout << "App Name (EN): " << info.AppNameEn << "\n\n";
@@ -2270,6 +2283,7 @@ int main(int argc, char *argv[]) {
 			return 0;
 		}
 	}
+
 	//检查更新
 	thread UpD(checkUpdate, true);
 	UpD.detach();
