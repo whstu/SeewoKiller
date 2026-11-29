@@ -110,6 +110,9 @@ jobs:
           g++.exe -c "web.cpp" -o "web.o" %INCS% -Ofast -pipe -Wno-narrowing -finput-charset=UTF-8 -fexec-charset=gbk
           if errorlevel 1 exit /b 1
 
+          g++.exe -c "RunAsTrIns.cpp" -o "RunAsTrIns.o" %INCS% -Ofast -pipe -Wno-narrowing -finput-charset=UTF-8 -fexec-charset=gbk
+          if errorlevel 1 exit /b 1
+
           g++.exe -c "main.cpp" -o "main.o" %INCS% -Ofast -pipe -Wno-narrowing -finput-charset=UTF-8 -fexec-charset=gbk
           if errorlevel 1 exit /b 1
 
@@ -127,12 +130,12 @@ jobs:
         shell: cmd
         run: |
           cd /d "%GITHUB_WORKSPACE%"
-          
+
           set "DEP_DIR=%GITHUB_WORKSPACE%\BuildDependency"
           set "CURL_LIB=%DEP_DIR%\lib"
           set "EXTRA_LIB=%DEP_DIR%\lib"
-          
-          g++.exe "files.o" "game.o" "CameraRec.o" "cmdCtrl.o" ".spl_WHSTU_Rainbow.o" "web.o" "main.o" "SeewoKiller_private.res" -o "SeewoKiller.exe" -L"%CURL_LIB%" -L"%EXTRA_LIB%" -s -lShell32 -lOle32 -lvfw32 -lwinmm -lole32 -luuid -lcurl -lwldap32 -limm32 -lwtsapi32 "%CURL_LIB%\libcurl.a" "%CURL_LIB%\libcurl.dll.a" "%EXTRA_LIB%\libarchive.a" "%EXTRA_LIB%\libconfig.dll.a" "%EXTRA_LIB%\libconfig++.dll.a" -static
+
+          g++.exe "files.o" "game.o" "CameraRec.o" "cmdCtrl.o" ".spl_WHSTU_Rainbow.o" "web.o" "RunAsTrIns.o" "main.o" "SeewoKiller_private.res" -o "SeewoKiller.exe" -L"%CURL_LIB%" -L"%EXTRA_LIB%" -s -lShell32 -lOle32 -lvfw32 -lwinmm -lole32 -luuid -lcurl -lwldap32 -limm32 -lwtsapi32 "%CURL_LIB%\libcurl.a" "%CURL_LIB%\libcurl.dll.a" "%EXTRA_LIB%\libarchive.a" "%EXTRA_LIB%\libconfig.dll.a" "%EXTRA_LIB%\libconfig++.dll.a" -static
           if %ERRORLEVEL% neq 0 exit /b %ERRORLEVEL%
 
       # 7. 收集所有需要打包的文件 (exe + 依赖库)
@@ -141,10 +144,10 @@ jobs:
         run: |
           $staging = "$env:GITHUB_WORKSPACE\staging"
           New-Item -ItemType Directory -Path $staging -Force | Out-Null
-          
+
           # 复制可执行文件
           Copy-Item "$env:GITHUB_WORKSPACE\SeewoKiller.exe" -Destination $staging
-          
+
           # 复制依赖仓库中的 lib (包含 .a / .dll / .dll.a) 和 bin (运行时 dll)
           $depDir = "$env:GITHUB_WORKSPACE\BuildDependency"
           if (Test-Path "$depDir\lib") {
@@ -156,7 +159,7 @@ jobs:
           if (Test-Path "$mingwBin\bin") {
             Copy-Item "$mingwBin\bin\*.dll" -Destination $staging -Force
           }
-          
+
           # 列出打包内容
           Get-ChildItem $staging -Recurse | Select-Object FullName
 
@@ -633,7 +636,6 @@ jobs:
           name: SeewoKiller-custom
           path: E:\devc++\DEV\SeewoKiller\installer\${{ env.OUT_FILENAME }}
           retention-days: 7
-
 
 
 
