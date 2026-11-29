@@ -1,5 +1,5 @@
 ; 脚本由 Inno Setup 脚本向导 生成！
-; 有关创建 Inno Setup  脚本文件的详细资料请查阅帮助文档！
+; 有关创建 Inno Setup 脚本文件的详细资料请查阅帮助文档！
 
 #define MyAppName "希沃克星"
 #define MyAppVersion "2.2.1"
