@@ -242,7 +242,7 @@ jobs:
         shell: pwsh
         run: |
           # $branch = "${{ github.ref_name }}"
-          $branch = "dev"
+          $branch = "main"
           $repo = "${{ github.workspace }}\SeewoKillerRepo"
           git clone --depth 1 --branch $branch https://github.com/whstu/SeewoKiller.git $repo
           if ($LASTEXITCODE -ne 0) {
@@ -353,7 +353,7 @@ jobs:
         shell: pwsh
         run: |
           # $branch = "${{ github.ref_name }}"
-          $branch = "dev"
+          $branch = "main"
           $repo = "${{ github.workspace }}\SeewoKillerRepo"
           git clone --depth 1 --branch $branch https://github.com/whstu/SeewoKiller.git $repo
           if ($LASTEXITCODE -ne 0) {
@@ -465,7 +465,7 @@ jobs:
         shell: pwsh
         run: |
           # $branch = "${{ github.ref_name }}"
-          $branch = "dev"
+          $branch = "main"
           $repo = "${{ github.workspace }}\SeewoKillerRepo"
           git clone --depth 1 --branch $branch https://github.com/whstu/SeewoKiller.git $repo
           if ($LASTEXITCODE -ne 0) {
@@ -578,7 +578,7 @@ jobs:
         shell: pwsh
         run: |
           # $branch = "${{ github.ref_name }}"
-          $branch = "dev"
+          $branch = "main"
           $repo = "${{ github.workspace }}\SeewoKillerRepo"
           git clone --depth 1 --branch $branch https://github.com/whstu/SeewoKiller.git $repo
           if ($LASTEXITCODE -ne 0) {
@@ -692,7 +692,7 @@ jobs:
         shell: pwsh
         run: |
           # $branch = "${{ github.ref_name }}"
-          $branch = "dev"
+          $branch = "main"
           $repo = "${{ github.workspace }}\SeewoKillerRepo"
           git clone --depth 1 --branch $branch https://github.com/whstu/SeewoKiller.git $repo
           if ($LASTEXITCODE -ne 0) {
@@ -807,7 +807,7 @@ jobs:
         shell: pwsh
         run: |
           # $branch = "${{ github.ref_name }}"
-          $branch = "dev"
+          $branch = "main"
           $repo = "${{ github.workspace }}\SeewoKillerRepo"
           git clone --depth 1 --branch $branch https://github.com/whstu/SeewoKiller.git $repo
           if ($LASTEXITCODE -ne 0) {
