@@ -199,7 +199,7 @@ jobs:
     needs: build
     env:
       TARGET_DIR: E:\devc++\DEV\SeewoKiller
-      ISS_FILENAME: main-custom.iss
+      ISS_FILENAME: SeewoKiller-custom.iss
       OUT_FILENAME: SeewoKiller_custom.exe
 
     steps:
@@ -273,7 +273,7 @@ jobs:
 
           New-Item -ItemType Directory -Path "$dst\installer" -Force | Out-Null
 
-      # 6. 使用 Inno Setup 编译 main-custom.iss
+      # 6. 使用 Inno Setup 编译安装脚本
       - name: 编译 Inno Setup 脚本
         shell: cmd
         run: |
@@ -310,7 +310,7 @@ jobs:
     needs: build
     env:
       TARGET_DIR: E:\devc++\DEV\SeewoKiller
-      ISS_FILENAME: main-with-nothing.iss
+      ISS_FILENAME: SeewoKiller-with-nothing.iss
       OUT_FILENAME: SeewoKiller_with_nothing.exe
 
     steps:
@@ -384,7 +384,7 @@ jobs:
 
           New-Item -ItemType Directory -Path "$dst\installer" -Force | Out-Null
 
-      # 6. 使用 Inno Setup 编译 main-custom.iss
+      # 6. 使用 Inno Setup 编译安装脚本
       - name: 编译 Inno Setup 脚本
         shell: cmd
         run: |
@@ -422,7 +422,7 @@ jobs:
     needs: build
     env:
       TARGET_DIR: E:\devc++\DEV\SeewoKiller
-      ISS_FILENAME: main-with-ai.iss
+      ISS_FILENAME: SeewoKiller-with-ai.iss
       OUT_FILENAME: SeewoKiller_with_ai.exe
 
     steps:
@@ -496,7 +496,7 @@ jobs:
 
           New-Item -ItemType Directory -Path "$dst\installer" -Force | Out-Null
 
-      # 6. 使用 Inno Setup 编译 main-custom.iss
+      # 6. 使用 Inno Setup 编译安装脚本
       - name: 编译 Inno Setup 脚本
         shell: cmd
         run: |
@@ -535,7 +535,7 @@ jobs:
     needs: build
     env:
       TARGET_DIR: E:\devc++\DEV\SeewoKiller
-      ISS_FILENAME: main-with-freeze.iss
+      ISS_FILENAME: SeewoKiller-with-freeze.iss
       OUT_FILENAME: SeewoKiller_with_freeze.exe
 
     steps:
@@ -609,7 +609,7 @@ jobs:
 
           New-Item -ItemType Directory -Path "$dst\installer" -Force | Out-Null
 
-      # 6. 使用 Inno Setup 编译 main-custom.iss
+      # 6. 使用 Inno Setup 编译安装脚本
       - name: 编译 Inno Setup 脚本
         shell: cmd
         run: |
@@ -649,7 +649,7 @@ jobs:
     needs: build
     env:
       TARGET_DIR: E:\devc++\DEV\SeewoKiller
-      ISS_FILENAME: main-with-gui.iss
+      ISS_FILENAME: SeewoKiller-with-gui.iss
       OUT_FILENAME: SeewoKiller_with_gui.exe
 
     steps:
@@ -723,7 +723,7 @@ jobs:
 
           New-Item -ItemType Directory -Path "$dst\installer" -Force | Out-Null
 
-      # 6. 使用 Inno Setup 编译 main-custom.iss
+      # 6. 使用 Inno Setup 编译安装脚本
       - name: 编译 Inno Setup 脚本
         shell: cmd
         run: |
@@ -764,7 +764,7 @@ jobs:
     needs: build
     env:
       TARGET_DIR: E:\devc++\DEV\SeewoKiller
-      ISS_FILENAME: main-with-gui-and-freeze.iss
+      ISS_FILENAME: SeewoKiller-with-gui-and-freeze.iss
       OUT_FILENAME: SeewoKiller_with_gui_and_freeze.exe
 
     steps:
@@ -838,7 +838,7 @@ jobs:
 
           New-Item -ItemType Directory -Path "$dst\installer" -Force | Out-Null
 
-      # 6. 使用 Inno Setup 编译 main-custom.iss
+      # 6. 使用 Inno Setup 编译安装脚本
       - name: 编译 Inno Setup 脚本
         shell: cmd
         run: |
